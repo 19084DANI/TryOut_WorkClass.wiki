@@ -8,8 +8,7 @@ public class hellloWorld{
          public static void main(String[] args){                      
                  System.out.println("HOLA MUNDO");                    
         }                                                             
- }   
-                                                                 
+ }                                                                 
 ```
 * Configuracion de Git
 ```
@@ -33,5 +32,10 @@ touch file{1..9}.txt -> **Crear (en este caso 9) archivos**
 ```
 * Conectar con github
 ```
-
+ssh-keygen -t ed25519 -C "Correo Preferencial" -> **genera un par de claves SSH (una privada y una pública)**
+ll -a -> **Listar archivos en el directorio**
+cd .ssh -> **entrar al ese directorio .shh**
+eval "$(ssh-agent -s)" -> **Genera un Código personal**
+ssh-add ~/.ssh/id_ed25519.pub -> **Agrega tu clave privada a ssh**
+ssh -T git@github.com ->Comprueba si se puede conectar a github
 ```
